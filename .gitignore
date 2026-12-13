@@ -1,0 +1,43 @@
+
+# Trained Machine Learning Models
+models/
+*.joblib
+*.pkl
+*.pickle
+
+# Dataset files
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build files
+build/
+dist/
+*.egg-info/
